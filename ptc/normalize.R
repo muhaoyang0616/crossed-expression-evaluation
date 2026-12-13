@@ -1,0 +1,41 @@
+suppressPackageStartupMessages({library(data.table);library(edgeR)})
+setDTthreads(2)
+meta=fread("manifest.tsv",colClasses=c(role="character"))
+stopifnot(nrow(meta)==118,!anyDuplicated(meta$uuid),all(table(meta$patient,meta$role)==1))
+read_count=function(i){
+ p=file.path("local/raw",meta$uuid[i])
+ stopifnot(readLines(p,n=1)=="# gene-model: GENCODE v36")
+ d=fread(p,skip="gene_id",select=c("gene_id","gene_name","unstranded"),na.strings="")
+ d=d[startsWith(gene_id,"ENSG")]
+ stopifnot(!anyDuplicated(d$gene_id),all(is.finite(d$unstranded)),all(d$unstranded>=0),all(d$unstranded%%1==0))
+ d
+}
+ref=read_count(1)
+x=vapply(seq_len(nrow(meta)),function(i){
+ d=read_count(i)
+ stopifnot(identical(d$gene_id,ref$gene_id),identical(d$gene_name,ref$gene_name))
+ as.numeric(d$unstranded)
+},numeric(nrow(ref)))
+colnames(x)=meta$uuid
+id=ref$gene_name
+ok=!is.na(id)&nzchar(id)&!duplicated(id)&!duplicated(id,fromLast=TRUE)
+rownames(x)=ref$gene_id
+keep=rowSums(edgeR::cpm(x,log=FALSE)>=1)>=59
+keep=keep[ok];names(keep)=id[ok]
+pick=function(arm)which(meta$role==arm)
+i=pick("01");j=pick("11")
+stopifnot(identical(meta$patient[i],meta$patient[j]))
+proc=function(method){
+ y=edgeR::calcNormFactors(edgeR::DGEList(counts=x),method=method)
+ z=edgeR::cpm(y,log=TRUE,prior.count=2,normalized.lib.sizes=TRUE)
+ z=z[ok,,drop=FALSE];rownames(z)=id[ok]
+ v=z[,i]-z[,j]
+ colnames(v)=meta$patient[i]
+ stopifnot(all(is.finite(v)),ncol(v)==59,identical(names(keep),rownames(v)))
+ print(list(method=method,range=range(y$samples$norm.factors)))
+ v
+}
+out=list(T=proc("TMM"),L=proc("none"),U=proc("upperquartile"),keep=keep)
+print(c(genes=nrow(ref),uniqueSymbols=sum(ok),retained=sum(keep),pairs=ncol(out$T)))
+saveRDS(out,"local/TCGA-THCA.rds")
+print(sessionInfo())

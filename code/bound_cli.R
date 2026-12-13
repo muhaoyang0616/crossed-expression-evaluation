@@ -1,0 +1,5 @@
+library(data.table)
+source("bounds.R")
+args=commandArgs(TRUE);stopifnot(length(args)==2)
+x=fread(args[1]);stopifnot(!anyDuplicated(x[,.(task,gene)]))
+fwrite(x[,bounds(eO,hO,eR,hR,yO,yR),by=task],args[2],sep="\t")

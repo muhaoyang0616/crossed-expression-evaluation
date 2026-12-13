@@ -7,3 +7,4 @@ code/joint.tsv
 code/rotations.tsv
 code/gene_examples.tsv
 .DS_Store
+local/
