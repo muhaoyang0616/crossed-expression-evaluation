@@ -1,0 +1,9 @@
+rebuild/local/
+code/input/
+code/figures/
+code/calculated.tsv
+code/boot.tsv
+code/joint.tsv
+code/rotations.tsv
+code/gene_examples.tsv
+.DS_Store

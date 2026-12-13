@@ -1,0 +1,32 @@
+library(data.table);setDTthreads(2)
+strong=c("grouped","equalIVW","rms")
+makepred=function(a,b,u,v,pool,future){
+ raw=((a-b)^2-u-v)/2
+ R=sqrt(mean((a-b)^2/(u+v)))
+ tier=ceiling(frank(pool,ties.method="first")*5/length(pool))
+ shared=pmax(0,ave(raw,tier,FUN=mean))
+ calc=function(tau){
+  w=1/(u+tau);z=1/(v+tau);s=1/(w+z)
+  data.table(e=(a*w+b*z)*s,h=1.96*sqrt(s+tau+future))
+ }
+ iv=calc(0);gr=calc(shared)
+ scaleIV=function(k)data.table(e=iv$e,h=iv$h*k)
+ eq=scaleIV(mean(gr$h)/mean(iv$h));rms=scaleIV(max(1,R))
+ blend=data.table(e=(gr$e+2*iv$e)/3,h=(gr$h+eq$h+rms$h)/3)
+ predictions=rbindlist(list(IVW=iv,wide=scaleIV(1.5),DL=calc(pmax(0,raw)),pooled=calc(max(0,mean(raw))),grouped=gr,equalIVW=eq,rms=rms,blend=blend),idcol="method")
+ predictions[,disagreement:=R]
+ predictions
+}
+measure=function(d){
+ d[,.(R=disagreement[1],score=mean(2*h+40*pmax(abs(y-e)-h,0)),coverage=mean(abs(y-e)<=h),width=mean(2*h),mae=mean(abs(y-e)),direction=mean(y*e>0)),by=method]
+}
+test=function(tt,a,b,u,v,pool,future,y){
+ d=makepred(a,b,u,v,pool,future)
+ d[,y:=rep(y,8)]
+ measure(d)[,id:=tt]
+}
+choose=function(train,r){
+ stopifnot(is.finite(r),r>0)
+ near=unique(train[order(abs(log(R/r)),id),id])[1:3]
+ train[id%in%near&method%in%strong,.(cost=mean(relative)),by=method][order(cost,method),method][1]
+}

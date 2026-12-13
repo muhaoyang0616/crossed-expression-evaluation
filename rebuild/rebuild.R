@@ -1,0 +1,50 @@
+suppressPackageStartupMessages({library(data.table);library(matrixStats);library(affy);library(hgu133plus2.db)})
+setDTthreads(2)
+m=fread("samples.tsv",colClasses=c(donor="character"))
+center=function(x)lapply(x,function(a)if(!is.null(a))sweep(a,2,colMedians(a)))
+args=commandArgs(TRUE)
+ids=c("GSE16879","GSE38713","GSE3467","GSE3678","GSE9452","GSE60542","GSE13367","GSE33630")
+stopifnot(!anyDuplicated(m$gsm),setequal(unique(m$id),ids),all(args%in%ids))
+dir.create("local/full",recursive=TRUE,showWarnings=FALSE)
+db=hgu133plus2.db
+an=unique(as.data.table(AnnotationDbi::select(db,keys=keys(db,keytype="PROBEID"),keytype="PROBEID",columns="SYMBOL"))[!is.na(SYMBOL)])
+an=an[!duplicated(PROBEID)&!duplicated(PROBEID,fromLast=T)]
+run_one=function(id0){
+s=m[id==id0&use==1][order(gsm)]
+print(c(id0,nrow(s)))
+convert=function(x){
+ stopifnot(!anyDuplicated(rownames(x)),all(is.finite(x)),identical(colnames(x),s$gsm))
+ a=an[PROBEID%in%rownames(x)]
+ y=limma::avereps(x[a$PROBEID,,drop=FALSE],ID=a$SYMBOL)
+ grab=function(k){
+  v=s[arm==k][order(donor)]
+  b=y[,v$gsm,drop=F];colnames(b)=v$donor;b
+ }
+ l=grab("D");r=grab("C")
+ if(s$task[1]=="PTC"){stopifnot(identical(colnames(l),colnames(r)));l=l-r;r=NULL}
+ list(a=l,b=r)
+}
+cmd=paste0("gzip -dc local/raw/",id0,".gz | sed -n '/^!series_matrix_table_begin/,/^!series_matrix_table_end/p' | sed '1d;$d'")
+t=fread(cmd=cmd)
+stopifnot(setequal(names(t)[-1],m[id==id0,gsm]))
+x=as.matrix(t[,s$gsm,with=FALSE]);rownames(x)=t$ID_REF
+v=quantile(x,c(0,.01,.5,.99,1));print(v)
+if(v[4]>100 || (v[1]>=0 && v[4]-v[2]>50))x=log2(pmax(x,1))
+o=convert(x)
+f=file.path("local/raw",paste0(s$gsm,".CEL.gz"))
+ab=ReadAffy(filenames=f,verbose=FALSE)
+stopifnot(annotation(ab)=="hgu133plus2")
+proc=function(q){
+ x=exprs(affy::rma(ab,normalize=q,background=TRUE))
+ colnames(x)=sub(".CEL.gz$","",basename(colnames(x)))
+ stopifnot(nrow(x)==54675)
+ convert(x)
+}
+r=proc(TRUE);n=proc(FALSE)
+out=list(O=o,R=r,N=n,C=center(n))
+for(x in out)stopifnot(setequal(rownames(x$a),rownames(o$a)),identical(colnames(x$a),colnames(o$a)))
+saveRDS(out,file.path("local/full",paste0(id0,".rds")))
+print(c(id0,nrow(o$a),"complete"))
+}
+for(i in if(length(args))args else ids){run_one(i);gc()}
+print(sessionInfo())

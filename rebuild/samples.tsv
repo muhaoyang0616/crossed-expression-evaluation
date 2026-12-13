@@ -1,0 +1,488 @@
+task	id	gsm	use	donor	arm	status
+UC	GSE13367	GSM337490	1	Patient 1	D	included
+UC	GSE13367	GSM337491	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337492	1	Patient 3	C	included
+UC	GSE13367	GSM337493	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337494	1	Patient 5	D	included
+UC	GSE13367	GSM337495	1	Patient 6	D	included
+UC	GSE13367	GSM337496	1	Patient 7	D	included
+UC	GSE13367	GSM337497	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337498	1	Patient 9	C	included
+UC	GSE13367	GSM337499	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337500	1	Patient 11	D	included
+UC	GSE13367	GSM337501	1	Patient 12	C	included
+UC	GSE13367	GSM337502	1	Patient 13	C	included
+UC	GSE13367	GSM337503	1	Patient 14	D	included
+UC	GSE13367	GSM337504	1	Patient 15	C	included
+UC	GSE13367	GSM337505	1	Patient 16	C	included
+UC	GSE13367	GSM337506	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337507	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337508	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337509	1	Patient 20	C	included
+UC	GSE13367	GSM337510	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337511	1	Patient 22	C	included
+UC	GSE13367	GSM337512	1	Patient 23	C	included
+UC	GSE13367	GSM337513	1	Patient 24	D	included
+UC	GSE13367	GSM337514	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337515	1	Patient 26	D	included
+UC	GSE13367	GSM337516	1	Patient 27	C	included
+UC	GSE13367	GSM337517	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337518	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337519	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337520	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337521	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337522	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337523	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337524	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337525	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337526	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337527	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337528	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337529	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337530	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337531	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337532	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337533	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337534	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337535	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337536	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337537	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337538	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337539	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337540	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337541	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337542	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337543	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337544	0			not inflamed UC or control biopsy
+UC	GSE13367	GSM337545	0			not inflamed UC or control biopsy
+UC	GSE16879	GSM364627	1	CO1	C	included
+UC	GSE16879	GSM364628	1	CO2	C	included
+UC	GSE16879	GSM364629	1	CO3	C	included
+UC	GSE16879	GSM364630	1	CO4	C	included
+UC	GSE16879	GSM364631	1	CO5	C	included
+UC	GSE16879	GSM364632	1	CO6	C	included
+UC	GSE16879	GSM364633	1	UCR1_beforeT	D	included
+UC	GSE16879	GSM364634	1	UCR2_beforeT	D	included
+UC	GSE16879	GSM364635	1	UCR3_beforeT	D	included
+UC	GSE16879	GSM364636	1	UCR4_beforeT	D	included
+UC	GSE16879	GSM364637	1	UCR5_beforeT	D	included
+UC	GSE16879	GSM364638	1	UCR6_beforeT	D	included
+UC	GSE16879	GSM364639	1	UCR7_beforeT	D	included
+UC	GSE16879	GSM364640	1	UCR8_beforeT	D	included
+UC	GSE16879	GSM364641	1	UCNR1_beforeT	D	included
+UC	GSE16879	GSM364642	1	UCNR2_beforeT	D	included
+UC	GSE16879	GSM364643	1	UCNR3_beforeT	D	included
+UC	GSE16879	GSM364644	1	UCNR4_beforeT	D	included
+UC	GSE16879	GSM364645	1	UCNR5_beforeT	D	included
+UC	GSE16879	GSM364646	1	UCNR6_beforeT	D	included
+UC	GSE16879	GSM364647	1	UCNR7_beforeT	D	included
+UC	GSE16879	GSM364648	1	UCNR8_beforeT	D	included
+UC	GSE16879	GSM364649	1	UCNR9_beforeT	D	included
+UC	GSE16879	GSM364650	1	UCNR10_beforeT	D	included
+UC	GSE16879	GSM364651	1	UCNR11_beforeT	D	included
+UC	GSE16879	GSM364652	1	UCNR12_beforeT	D	included
+UC	GSE16879	GSM364653	1	UCNR13_beforeT	D	included
+UC	GSE16879	GSM364654	1	UCNR14_beforeT	D	included
+UC	GSE16879	GSM364655	1	UCNR15_beforeT	D	included
+UC	GSE16879	GSM364656	1	UCNR16_beforeT	D	included
+UC	GSE16879	GSM422963	0			not baseline UC or colon control
+UC	GSE16879	GSM422965	0			not baseline UC or colon control
+UC	GSE16879	GSM422967	0			not baseline UC or colon control
+UC	GSE16879	GSM422969	0			not baseline UC or colon control
+UC	GSE16879	GSM422971	0			not baseline UC or colon control
+UC	GSE16879	GSM422973	0			not baseline UC or colon control
+UC	GSE16879	GSM422975	0			not baseline UC or colon control
+UC	GSE16879	GSM422977	0			not baseline UC or colon control
+UC	GSE16879	GSM422979	0			not baseline UC or colon control
+UC	GSE16879	GSM422981	0			not baseline UC or colon control
+UC	GSE16879	GSM422983	0			not baseline UC or colon control
+UC	GSE16879	GSM422985	0			not baseline UC or colon control
+UC	GSE16879	GSM422987	0			not baseline UC or colon control
+UC	GSE16879	GSM422989	0			not baseline UC or colon control
+UC	GSE16879	GSM422991	0			not baseline UC or colon control
+UC	GSE16879	GSM422993	0			not baseline UC or colon control
+UC	GSE16879	GSM422995	0			not baseline UC or colon control
+UC	GSE16879	GSM422997	0			not baseline UC or colon control
+UC	GSE16879	GSM422999	0			not baseline UC or colon control
+UC	GSE16879	GSM423001	0			not baseline UC or colon control
+UC	GSE16879	GSM423003	0			not baseline UC or colon control
+UC	GSE16879	GSM423005	0			not baseline UC or colon control
+UC	GSE16879	GSM423007	0			not baseline UC or colon control
+UC	GSE16879	GSM423009	0			not baseline UC or colon control
+UC	GSE16879	GSM423010	0			not baseline UC or colon control
+UC	GSE16879	GSM423011	0			not baseline UC or colon control
+UC	GSE16879	GSM423012	0			not baseline UC or colon control
+UC	GSE16879	GSM423013	0			not baseline UC or colon control
+UC	GSE16879	GSM423014	0			not baseline UC or colon control
+UC	GSE16879	GSM423015	0			not baseline UC or colon control
+UC	GSE16879	GSM423016	0			not baseline UC or colon control
+UC	GSE16879	GSM423017	0			not baseline UC or colon control
+UC	GSE16879	GSM423018	0			not baseline UC or colon control
+UC	GSE16879	GSM423019	0			not baseline UC or colon control
+UC	GSE16879	GSM423020	0			not baseline UC or colon control
+UC	GSE16879	GSM423021	0			not baseline UC or colon control
+UC	GSE16879	GSM423022	0			not baseline UC or colon control
+UC	GSE16879	GSM423023	0			not baseline UC or colon control
+UC	GSE16879	GSM423024	0			not baseline UC or colon control
+UC	GSE16879	GSM423025	0			not baseline UC or colon control
+UC	GSE16879	GSM423026	0			not baseline UC or colon control
+UC	GSE16879	GSM423027	0			not baseline UC or colon control
+UC	GSE16879	GSM423028	0			not baseline UC or colon control
+UC	GSE16879	GSM423029	0			not baseline UC or colon control
+UC	GSE16879	GSM423030	0			not baseline UC or colon control
+UC	GSE16879	GSM423031	0			not baseline UC or colon control
+UC	GSE16879	GSM423032	0			not baseline UC or colon control
+UC	GSE16879	GSM423033	0			not baseline UC or colon control
+UC	GSE16879	GSM423034	0			not baseline UC or colon control
+UC	GSE16879	GSM423035	0			not baseline UC or colon control
+UC	GSE16879	GSM423036	0			not baseline UC or colon control
+UC	GSE16879	GSM423037	0			not baseline UC or colon control
+UC	GSE16879	GSM423038	0			not baseline UC or colon control
+UC	GSE16879	GSM423039	0			not baseline UC or colon control
+UC	GSE16879	GSM423040	0			not baseline UC or colon control
+UC	GSE16879	GSM423041	0			not baseline UC or colon control
+UC	GSE16879	GSM423042	0			not baseline UC or colon control
+UC	GSE16879	GSM423043	0			not baseline UC or colon control
+UC	GSE16879	GSM423044	0			not baseline UC or colon control
+UC	GSE16879	GSM423045	0			not baseline UC or colon control
+UC	GSE16879	GSM423046	0			not baseline UC or colon control
+UC	GSE16879	GSM423047	0			not baseline UC or colon control
+UC	GSE16879	GSM423048	0			not baseline UC or colon control
+UC	GSE16879	GSM423049	0			not baseline UC or colon control
+UC	GSE16879	GSM423050	0			not baseline UC or colon control
+UC	GSE16879	GSM423051	0			not baseline UC or colon control
+UC	GSE16879	GSM423052	0			not baseline UC or colon control
+UC	GSE16879	GSM423053	0			not baseline UC or colon control
+UC	GSE16879	GSM423054	0			not baseline UC or colon control
+UC	GSE16879	GSM423055	0			not baseline UC or colon control
+UC	GSE16879	GSM423056	0			not baseline UC or colon control
+UC	GSE16879	GSM423057	0			not baseline UC or colon control
+UC	GSE16879	GSM423058	0			not baseline UC or colon control
+UC	GSE16879	GSM423059	0			not baseline UC or colon control
+UC	GSE16879	GSM423060	0			not baseline UC or colon control
+UC	GSE16879	GSM423061	0			not baseline UC or colon control
+UC	GSE16879	GSM423062	0			not baseline UC or colon control
+UC	GSE16879	GSM423063	0			not baseline UC or colon control
+UC	GSE16879	GSM423064	0			not baseline UC or colon control
+UC	GSE16879	GSM423065	0			not baseline UC or colon control
+UC	GSE16879	GSM423066	0			not baseline UC or colon control
+UC	GSE16879	GSM423067	0			not baseline UC or colon control
+UC	GSE16879	GSM423068	0			not baseline UC or colon control
+UC	GSE16879	GSM423069	0			not baseline UC or colon control
+UC	GSE16879	GSM423070	0			not baseline UC or colon control
+UC	GSE16879	GSM423071	0			not baseline UC or colon control
+UC	GSE16879	GSM423072	0			not baseline UC or colon control
+UC	GSE16879	GSM423073	0			not baseline UC or colon control
+UC	GSE16879	GSM423074	0			not baseline UC or colon control
+UC	GSE16879	GSM423075	0			not baseline UC or colon control
+UC	GSE16879	GSM423076	0			not baseline UC or colon control
+UC	GSE16879	GSM423077	0			not baseline UC or colon control
+UC	GSE16879	GSM423078	0			not baseline UC or colon control
+UC	GSE16879	GSM423079	0			not baseline UC or colon control
+UC	GSE16879	GSM423080	0			not baseline UC or colon control
+UC	GSE16879	GSM423081	0			not baseline UC or colon control
+UC	GSE16879	GSM423082	0			not baseline UC or colon control
+UC	GSE16879	GSM423083	0			not baseline UC or colon control
+UC	GSE16879	GSM423084	0			not baseline UC or colon control
+UC	GSE16879	GSM423085	0			not baseline UC or colon control
+UC	GSE16879	GSM423086	0			not baseline UC or colon control
+UC	GSE16879	GSM423087	0			not baseline UC or colon control
+UC	GSE16879	GSM423088	0			not baseline UC or colon control
+PTC	GSE33630	GSM831749	0			incomplete pair or other histology
+PTC	GSE33630	GSM831750	0			incomplete pair or other histology
+PTC	GSE33630	GSM831751	0			incomplete pair or other histology
+PTC	GSE33630	GSM831752	0			incomplete pair or other histology
+PTC	GSE33630	GSM831753	0			incomplete pair or other histology
+PTC	GSE33630	GSM831754	0			incomplete pair or other histology
+PTC	GSE33630	GSM831755	0			incomplete pair or other histology
+PTC	GSE33630	GSM831756	0			incomplete pair or other histology
+PTC	GSE33630	GSM831757	0			incomplete pair or other histology
+PTC	GSE33630	GSM831758	0			incomplete pair or other histology
+PTC	GSE33630	GSM831759	1	1030	D	included
+PTC	GSE33630	GSM831760	1	103	D	included
+PTC	GSE33630	GSM831761	1	1053	D	included
+PTC	GSE33630	GSM831762	1	1144	D	included
+PTC	GSE33630	GSM831763	1	1175	D	included
+PTC	GSE33630	GSM831764	1	1190	D	included
+PTC	GSE33630	GSM831765	1	1208	D	included
+PTC	GSE33630	GSM831766	1	1224	D	included
+PTC	GSE33630	GSM831767	1	1243	D	included
+PTC	GSE33630	GSM831768	1	1247	D	included
+PTC	GSE33630	GSM831769	1	130	D	included
+PTC	GSE33630	GSM831770	1	1319	D	included
+PTC	GSE33630	GSM831771	1	1328	D	included
+PTC	GSE33630	GSM831772	1	1337	D	included
+PTC	GSE33630	GSM831773	1	1367	D	included
+PTC	GSE33630	GSM831774	1	1426	D	included
+PTC	GSE33630	GSM831775	1	144	D	included
+PTC	GSE33630	GSM831776	1	145	D	included
+PTC	GSE33630	GSM831777	1	147	D	included
+PTC	GSE33630	GSM831778	1	1486	D	included
+PTC	GSE33630	GSM831779	1	1502	D	included
+PTC	GSE33630	GSM831780	1	165	D	included
+PTC	GSE33630	GSM831781	1	242	D	included
+PTC	GSE33630	GSM831782	1	243	D	included
+PTC	GSE33630	GSM831783	1	249	D	included
+PTC	GSE33630	GSM831784	1	307	D	included
+PTC	GSE33630	GSM831785	1	343	D	included
+PTC	GSE33630	GSM831786	1	366	D	included
+PTC	GSE33630	GSM831787	0			incomplete pair or other histology
+PTC	GSE33630	GSM831788	1	446	D	included
+PTC	GSE33630	GSM831789	0			incomplete pair or other histology
+PTC	GSE33630	GSM831790	1	501	D	included
+PTC	GSE33630	GSM831791	1	502	D	included
+PTC	GSE33630	GSM831792	1	515	D	included
+PTC	GSE33630	GSM831793	0			incomplete pair or other histology
+PTC	GSE33630	GSM831794	1	574	D	included
+PTC	GSE33630	GSM831795	1	601	D	included
+PTC	GSE33630	GSM831796	0			incomplete pair or other histology
+PTC	GSE33630	GSM831797	1	615	D	included
+PTC	GSE33630	GSM831798	1	686	D	included
+PTC	GSE33630	GSM831799	1	710	D	included
+PTC	GSE33630	GSM831800	0			incomplete pair or other histology
+PTC	GSE33630	GSM831801	1	758	D	included
+PTC	GSE33630	GSM831802	1	771	D	included
+PTC	GSE33630	GSM831803	1	886	D	included
+PTC	GSE33630	GSM831804	1	905	D	included
+PTC	GSE33630	GSM831805	1	939	D	included
+PTC	GSE33630	GSM831806	1	954	D	included
+PTC	GSE33630	GSM831807	1	964	D	included
+PTC	GSE33630	GSM831808	1	1030	C	included
+PTC	GSE33630	GSM831809	1	103	C	included
+PTC	GSE33630	GSM831810	1	1053	C	included
+PTC	GSE33630	GSM831811	1	1144	C	included
+PTC	GSE33630	GSM831812	1	1175	C	included
+PTC	GSE33630	GSM831813	1	1190	C	included
+PTC	GSE33630	GSM831814	1	1208	C	included
+PTC	GSE33630	GSM831815	1	1224	C	included
+PTC	GSE33630	GSM831816	1	1243	C	included
+PTC	GSE33630	GSM831817	1	1247	C	included
+PTC	GSE33630	GSM831818	1	130	C	included
+PTC	GSE33630	GSM831819	1	1319	C	included
+PTC	GSE33630	GSM831820	1	1328	C	included
+PTC	GSE33630	GSM831821	1	1337	C	included
+PTC	GSE33630	GSM831822	1	1367	C	included
+PTC	GSE33630	GSM831823	1	1426	C	included
+PTC	GSE33630	GSM831824	1	144	C	included
+PTC	GSE33630	GSM831825	1	145	C	included
+PTC	GSE33630	GSM831826	1	147	C	included
+PTC	GSE33630	GSM831827	1	1486	C	included
+PTC	GSE33630	GSM831828	1	1502	C	included
+PTC	GSE33630	GSM831829	1	165	C	included
+PTC	GSE33630	GSM831830	1	242	C	included
+PTC	GSE33630	GSM831831	1	243	C	included
+PTC	GSE33630	GSM831832	1	249	C	included
+PTC	GSE33630	GSM831833	1	307	C	included
+PTC	GSE33630	GSM831834	1	343	C	included
+PTC	GSE33630	GSM831835	1	366	C	included
+PTC	GSE33630	GSM831836	1	446	C	included
+PTC	GSE33630	GSM831837	1	501	C	included
+PTC	GSE33630	GSM831838	1	502	C	included
+PTC	GSE33630	GSM831839	1	515	C	included
+PTC	GSE33630	GSM831840	1	574	C	included
+PTC	GSE33630	GSM831841	1	601	C	included
+PTC	GSE33630	GSM831842	1	615	C	included
+PTC	GSE33630	GSM831843	1	686	C	included
+PTC	GSE33630	GSM831844	0			incomplete pair or other histology
+PTC	GSE33630	GSM831845	1	710	C	included
+PTC	GSE33630	GSM831846	1	758	C	included
+PTC	GSE33630	GSM831847	1	771	C	included
+PTC	GSE33630	GSM831848	1	886	C	included
+PTC	GSE33630	GSM831849	1	905	C	included
+PTC	GSE33630	GSM831850	1	939	C	included
+PTC	GSE33630	GSM831851	1	954	C	included
+PTC	GSE33630	GSM831852	1	964	C	included
+PTC	GSE33630	GSM831853	0			incomplete pair or other histology
+PTC	GSE3467	GSM77362	1	14	C	included
+PTC	GSE3467	GSM77363	1	14	D	included
+PTC	GSE3467	GSM77364	1	26	C	included
+PTC	GSE3467	GSM77365	1	26	D	included
+PTC	GSE3467	GSM77366	1	50	C	included
+PTC	GSE3467	GSM77367	1	50	D	included
+PTC	GSE3467	GSM77368	1	69	C	included
+PTC	GSE3467	GSM77369	1	69	D	included
+PTC	GSE3467	GSM77370	1	71	C	included
+PTC	GSE3467	GSM77371	1	71	D	included
+PTC	GSE3467	GSM77372	1	11	C	included
+PTC	GSE3467	GSM77373	1	11	D	included
+PTC	GSE3467	GSM77374	1	67	C	included
+PTC	GSE3467	GSM77375	1	67	D	included
+PTC	GSE3467	GSM77376	1	77	C	included
+PTC	GSE3467	GSM77377	1	77	D	included
+PTC	GSE3467	GSM77378	1	86	C	included
+PTC	GSE3467	GSM77379	1	86	D	included
+PTC	GSE3678	GSM85215	1	1	C	included
+PTC	GSE3678	GSM85216	1	2	C	included
+PTC	GSE3678	GSM85217	1	3	C	included
+PTC	GSE3678	GSM85218	1	4	C	included
+PTC	GSE3678	GSM85219	1	5	C	included
+PTC	GSE3678	GSM85220	1	6	C	included
+PTC	GSE3678	GSM85221	1	7	C	included
+PTC	GSE3678	GSM85222	1	1	D	included
+PTC	GSE3678	GSM85223	1	2	D	included
+PTC	GSE3678	GSM85224	1	3	D	included
+PTC	GSE3678	GSM85225	1	4	D	included
+PTC	GSE3678	GSM85226	1	5	D	included
+PTC	GSE3678	GSM85227	1	6	D	included
+PTC	GSE3678	GSM85228	1	7	D	included
+UC	GSE38713	GSM948550	1	b72	C	included
+UC	GSE38713	GSM948551	1	b76	C	included
+UC	GSE38713	GSM948552	1	b89	C	included
+UC	GSE38713	GSM948553	1	b93	C	included
+UC	GSE38713	GSM948554	1	b105	C	included
+UC	GSE38713	GSM948555	1	b106	C	included
+UC	GSE38713	GSM948556	1	b138	C	included
+UC	GSE38713	GSM948557	1	b143	C	included
+UC	GSE38713	GSM948558	1	b146	C	included
+UC	GSE38713	GSM948559	1	b147	C	included
+UC	GSE38713	GSM948560	1	b148	C	included
+UC	GSE38713	GSM948561	1	b156	C	included
+UC	GSE38713	GSM948562	1	b158	C	included
+UC	GSE38713	GSM948563	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948564	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948565	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948566	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948567	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948568	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948569	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948570	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948571	1	b36+	D	included
+UC	GSE38713	GSM948572	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948573	1	b38+	D	included
+UC	GSE38713	GSM948574	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948575	1	b44+	D	included
+UC	GSE38713	GSM948576	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948577	1	b45+	D	included
+UC	GSE38713	GSM948578	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948579	1	b66+	D	included
+UC	GSE38713	GSM948580	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948581	1	b78+	D	included
+UC	GSE38713	GSM948582	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948583	1	b86+	D	included
+UC	GSE38713	GSM948584	0			not active involved UC or noninflammatory control
+UC	GSE38713	GSM948585	1	B137+	D	included
+UC	GSE38713	GSM948586	1	r04	D	included
+UC	GSE38713	GSM948587	1	r07	D	included
+UC	GSE38713	GSM948588	1	r13	D	included
+UC	GSE38713	GSM948589	1	r18	D	included
+UC	GSE38713	GSM948590	1	r19	D	included
+UC	GSE38713	GSM948591	1	r22	D	included
+UC	GSE38713	GSM948592	1	r24	D	included
+UC	GSE9452	GSM239617	1	26	D	included
+UC	GSE9452	GSM239618	1	30	D	included
+UC	GSE9452	GSM239714	1	76	D	included
+UC	GSE9452	GSM239716	1	93	D	included
+UC	GSE9452	GSM239717	1	94	D	included
+UC	GSE9452	GSM239718	1	95	D	included
+UC	GSE9452	GSM239719	1	119	D	included
+UC	GSE9452	GSM239720	1	125	D	included
+UC	GSE9452	GSM239723	0			noninflamed UC
+UC	GSE9452	GSM239725	0			noninflamed UC
+UC	GSE9452	GSM239726	0			noninflamed UC
+UC	GSE9452	GSM239727	0			noninflamed UC
+UC	GSE9452	GSM239729	0			noninflamed UC
+UC	GSE9452	GSM239730	0			noninflamed UC
+UC	GSE9452	GSM239731	0			noninflamed UC
+UC	GSE9452	GSM239732	0			noninflamed UC
+UC	GSE9452	GSM240022	0			noninflamed UC
+UC	GSE9452	GSM240023	1	721	C	included
+UC	GSE9452	GSM240024	1	722	C	included
+UC	GSE9452	GSM240025	1	728	C	included
+UC	GSE9452	GSM240026	1	741	C	included
+UC	GSE9452	GSM240027	1	743	C	included
+UC	GSE9452	GSM240028	0			noninflamed UC
+UC	GSE9452	GSM240029	0			noninflamed UC
+UC	GSE9452	GSM240030	0			noninflamed UC
+UC	GSE9452	GSM240031	0			noninflamed UC
+PTC	GSE60542	GSM1481838	1	23	C	included
+PTC	GSE60542	GSM1481839	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481840	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481841	1	24	D	included
+PTC	GSE60542	GSM1481842	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481843	1	10	C	included
+PTC	GSE60542	GSM1481844	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481845	1	12	C	included
+PTC	GSE60542	GSM1481846	1	12	D	included
+PTC	GSE60542	GSM1481847	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481848	1	13	C	included
+PTC	GSE60542	GSM1481849	1	13	D	included
+PTC	GSE60542	GSM1481850	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481851	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481852	1	25	C	included
+PTC	GSE60542	GSM1481853	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481854	1	10	D	included
+PTC	GSE60542	GSM1481855	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481856	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481857	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481858	1	25	D	included
+PTC	GSE60542	GSM1481859	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481860	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481861	1	3	D	included
+PTC	GSE60542	GSM1481862	1	28	C	included
+PTC	GSE60542	GSM1481863	1	28	D	included
+PTC	GSE60542	GSM1481864	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481865	1	11	D	included
+PTC	GSE60542	GSM1481866	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481867	1	29	C	included
+PTC	GSE60542	GSM1481868	1	29	D	included
+PTC	GSE60542	GSM1481869	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481870	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481871	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481872	1	4	D	included
+PTC	GSE60542	GSM1481873	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481874	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481875	1	5	D	included
+PTC	GSE60542	GSM1481876	1	7	C	included
+PTC	GSE60542	GSM1481877	1	26	C	included
+PTC	GSE60542	GSM1481878	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481879	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481880	1	11	C	included
+PTC	GSE60542	GSM1481881	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481882	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481883	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481884	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481885	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481886	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481887	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481888	1	26	D	included
+PTC	GSE60542	GSM1481889	1	7	D	included
+PTC	GSE60542	GSM1481890	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481891	1	21	C	included
+PTC	GSE60542	GSM1481892	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481893	1	3	C	included
+PTC	GSE60542	GSM1481894	1	4	C	included
+PTC	GSE60542	GSM1481895	1	27	C	included
+PTC	GSE60542	GSM1481896	1	8	C	included
+PTC	GSE60542	GSM1481897	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481898	1	21	D	included
+PTC	GSE60542	GSM1481899	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481900	1	5	C	included
+PTC	GSE60542	GSM1481901	1	22	C	included
+PTC	GSE60542	GSM1481902	1	27	D	included
+PTC	GSE60542	GSM1481903	1	8	D	included
+PTC	GSE60542	GSM1481904	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481905	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481906	1	22	D	included
+PTC	GSE60542	GSM1481907	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481908	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481909	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481910	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481911	1	9	C	included
+PTC	GSE60542	GSM1481912	1	23	D	included
+PTC	GSE60542	GSM1481913	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481914	1	9	D	included
+PTC	GSE60542	GSM1481915	1	17	D	included
+PTC	GSE60542	GSM1481916	1	24	C	included
+PTC	GSE60542	GSM1481917	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481918	1	17	C	included
+PTC	GSE60542	GSM1481919	1	30	C	included
+PTC	GSE60542	GSM1481920	1	31	C	included
+PTC	GSE60542	GSM1481921	1	14	C	included
+PTC	GSE60542	GSM1481922	1	15	C	included
+PTC	GSE60542	GSM1481923	1	30	D	included
+PTC	GSE60542	GSM1481924	1	31	D	included
+PTC	GSE60542	GSM1481925	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481926	1	14	D	included
+PTC	GSE60542	GSM1481927	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481928	0			outside complete primary-normal pairs or extra block
+PTC	GSE60542	GSM1481929	1	15	D	included
