@@ -13,11 +13,11 @@ for(t in names0)for(k in c("O","R")){
  d=g[task==t&dev==k];n=if(t=="UC")11 else 5
  plot(0,type="n",xlim=c(-n,n),ylim=c(-n,n),xlab="Predicted contrast",ylab="Observed contrast",axes=FALSE)
  at=if(n==11)seq(-10,10,5) else seq(-4,4,2)
- abline(h=at,v=at,col="#E7ECEF");axis(1,at);axis(2,at)
+ abline(h=0,v=0,col="#C8D5DF");axis(1,at);axis(2,at)
  abline(0,1,lty=2,col=gray);abline(0,sum(d$e*d$y)/sum(d$e^2),col=ink,lwd=1.6)
  for(b in c(TRUE,FALSE)){v=d[inside==b];points(v$e,v$y,pch=16,cex=.49,col=adjustcolor(if(b)teal else rust,.6))}
  headp(paste(c("A","B","C","D")[(match(t,names0)-1)*2+match(k,c("O","R"))],"  ",t,"  /  ",if(k=="O")"O development, R target" else "R development, R target"))
- text(-.94*n,.86*n,sprintf("Coverage  %.1f%%",100*mean(d$inside)),adj=0,cex=.9)
+ text(-.91*n,.84*n,sprintf("Coverage  %.1f%%",100*mean(d$inside)),adj=0,cex=.9)
 }
 par(fig=c(0,1,0,.052),mar=rep(0,4),oma=rep(0,4),new=T)
 plot.new();legend("center",legend=c("Inside interval","Outside interval","Identity","Projection"),pch=c(16,16,NA,NA),lty=c(NA,NA,2,1),col=c(teal,rust,gray,ink),horiz=T,bty="n",cex=.95)
